@@ -1,4 +1,4 @@
-<img width="2172" height="724" alt="HermesLabs" src="https://github.com/user-attachments/assets/1453f52e-60ae-4cf5-949e-6bd0639f9389" />
+<img width="1220" height="400" alt="Screenshot 2026-08-14 at 15 36 14" src="https://github.com/user-attachments/assets/16c444b7-41a1-48cc-8641-e92c0f6f85f2" />
 
 ---
 
