@@ -1,5 +1,9 @@
 <img width="1220" height="400" alt="Screenshot 2026-08-14 at 15 36 14" src="https://github.com/user-attachments/assets/16c444b7-41a1-48cc-8641-e92c0f6f85f2" />
 
+
+<img width="1000" height="328" alt="galaxy-twinkle" src="https://github.com/user-attachments/assets/6f849248-6695-4b88-8449-0f37239fad21" />
+
+
 ---
 
 [![KQL](https://img.shields.io/badge/KQL-Library-blue?style=for-the-badge&logo=github&logoColor=white&link=URL)](https://github.com/0fflineDocs/KQL-Library)
